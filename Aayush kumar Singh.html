@@ -1,0 +1,1191 @@
+echo "# The-legend-artist" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/anukr0262-png/The-legend-artist.git
+git push -u origin main
+
+git remote add origin https://github.com/anukr0262-png/The-legend-artist.git
+git branch -M main
+git push -u origin main
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Legend Artist | Portfolio</title>
+    <style>
+        /* --- GLOBAL STYLES & VARIABLES --- */
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e3a8a;
+            --text-dark: #1f2937;
+            --text-light: #4b5563;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --accent-pink: #ec4899;
+            --accent-orange: #f97316;
+            --insta-gradient: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* --- HYPER-VIBRANCY CANVAS BACKGROUND OVERLAYS --- */
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            position: relative;
+            background-color: #ff0055;
+            
+            /* High-density colorful mathematical geometric framework background */
+            background-image: 
+                repeating-radial-gradient(circle at 50% 50%, transparent 0px, transparent 20px, rgba(37, 99, 235, 0.25) 21px, rgba(236, 72, 153, 0.25) 23px, transparent 24px, transparent 40px),
+                repeating-radial-gradient(circle at 0% 0%, transparent 0px, rgba(251, 146, 60, 0.2) 30px, rgba(45, 212, 191, 0.2) 60px, transparent 90px),
+                repeating-radial-gradient(circle at 100% 100%, transparent 0px, rgba(168, 85, 247, 0.2) 40px, rgba(59, 130, 246, 0.2) 80px, transparent 120px),
+                linear-gradient(135deg, #ffed4a 0%, #ff76ac 35%, #6ee7b7 70%, #93c5fd 100%);
+            
+            background-size: 120px 120px, 100% 100%, 100% 100%, 100% 100%;
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        /* The 59% Translucent Layer */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.41); 
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Background Interactive Canvas Styling */
+        #bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 0;
+        }
+
+        /* --- PREMIUM DYNAMIC GLASSMORPHISM CONTAINER PANEL --- */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.08);
+            transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), 
+                        box-shadow 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), 
+                        border-color 0.4s ease;
+        }
+
+        .glass-panel:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(236, 72, 153, 0.25);
+            border-color: rgba(236, 72, 153, 0.6);
+        }
+
+        /* --- COMPREHENSIVE MOTION ANIMATION ENGINE --- */
+        @keyframes entranceSlideDown {
+            from { opacity: 0; transform: translateY(-60px); filter: blur(8px); }
+            to { opacity: 1; transform: translateY(0); filter: blur(0); }
+        }
+
+        @keyframes textRainbow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes bounceSlow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        @keyframes pulseGlow {
+            0% { transform: scale(1); box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3); }
+            50% { transform: scale(1.05); box-shadow: 0 10px 30px rgba(236, 72, 153, 0.5); }
+            100% { transform: scale(1); box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3); }
+        }
+
+        @keyframes floatPic {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(3deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        /* Animation for the Rumble Strip Art Layer */
+        @keyframes rumbleScroll {
+            0% { background-position: 0 0; }
+            100% { background-position: 800px 0; }
+        }
+
+        /* Scroll-Driven Viewport Reveal Classes via JS */
+        .reveal-element {
+            opacity: 0;
+            transform: translateY(50px);
+            filter: blur(6px);
+            transition: all 1s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .reveal-element.active {
+            opacity: 1;
+            transform: translateY(0);
+            filter: blur(0);
+        }
+
+        /* --- NAVIGATION --- */
+        header {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        nav {
+            display: flex;
+            justify-content: flex-end; /* Pushes links to the right to clear space */
+            align-items: center;
+            height: 60px;
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-pink));
+            transition: width 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+            border-radius: 2px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* --- ANIME ART RUMBLE STRIP WITH OVERLAPPING TEXT --- */
+        .rumble-strip-container {
+            position: fixed;
+            top: 60px; /* Sits cleanly right under the header links */
+            left: 0;
+            width: 100%;
+            height: 85px; /* Taller area to easily contain the big bold branding */
+            z-index: 1001; /* High priority layering to overlap smoothly */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* The Transparent Moving Anime Artwork Layer underneath */
+        .rumble-art-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent layout */
+            background-image: url('https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=400&auto=format&fit=crop');
+            background-size: 350px auto;
+            background-repeat: repeat-x;
+            opacity: 0.35; /* Crisp transparency framework */
+            mix-blend-mode: multiply;
+            animation: rumbleScroll 18s linear infinite;
+            z-index: 1;
+        }
+
+        /* THE OVERLAPPING BIG BOLD CURSIVE BRAND TEXT */
+        .overlapping-logo {
+            font-family: 'Brush Script MT', 'Comic Sans MS', 'Lucida Handwriting', cursive;
+            font-size: 3.4rem;
+            font-weight: 900; /* Force Max-Bold Thickness profile */
+            color: var(--secondary-color);
+            z-index: 2; /* Ensures it sits firmly over the moving background strip artwork */
+            cursor: pointer;
+            text-shadow: 3px 3px 6px rgba(255, 255, 255, 0.9), 
+                         -3px -3px 6px rgba(255, 255, 255, 0.9),
+                         0px 0px 15px rgba(236, 72, 153, 0.6);
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), color 0.3s;
+            white-space: nowrap;
+            user-select: none;
+        }
+
+        .overlapping-logo:hover {
+            transform: scale(1.08) rotate(-1.5deg);
+            color: var(--accent-pink);
+            text-shadow: 0px 0px 20px rgba(37, 99, 235, 0.8), 2px 2px 4px #fff;
+        }
+
+        /* --- HERO SECTION --- */
+        #hero {
+            padding: 260px 0 100px 0; /* Expanded clearance gap padding for the taller strip module */
+            text-align: center;
+            animation: entranceSlideDown 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .hero-card {
+            padding: 60px 40px;
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .hero-content h1 {
+            font-size: 3.8rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, var(--primary-color), var(--accent-pink), var(--accent-orange), var(--secondary-color));
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: textRainbow 5s ease infinite;
+            margin-bottom: 5px;
+            transition: transform 0.3s ease;
+        }
+
+        .hero-content h1:hover {
+            transform: scale(1.05);
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.6rem;
+            color: var(--secondary-color);
+            font-weight: 600;
+            margin-bottom: 25px;
+            letter-spacing: 1.5px;
+            animation: bounceSlow 4s ease-in-out infinite;
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            color: var(--text-light);
+            margin-bottom: 35px;
+        }
+
+        /* --- CONTACT HUB STRIP --- */
+        .contact-strip {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 18px 32px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 50px;
+            max-width: 780px;
+            margin: 0 auto 25px auto;
+            border: 2px solid rgba(255, 255, 255, 1);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+            transition: all 0.4s ease;
+        }
+
+        .contact-strip:hover {
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.12);
+            transform: scale(1.02);
+            border-color: rgba(37, 99, 235, 0.2);
+        }
+
+        .contact-item {
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-item strong {
+            color: var(--primary-color);
+        }
+
+        .contact-item a {
+            color: var(--text-dark);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent-pink);
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 16px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            animation: pulseGlow 2.5s infinite;
+        }
+
+        .btn:hover {
+            background: linear-gradient(45deg, var(--accent-pink), var(--primary-color));
+            transform: scale(1.1) translateY(-4px);
+            box-shadow: 0 15px 30px rgba(236, 72, 153, 0.5);
+        }
+
+        /* --- ABOUT SECTION --- */
+        .about-card {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .cursive-title {
+            font-family: 'Brush Script MT', 'Comic Sans MS', 'Lucida Handwriting', cursive;
+            font-size: 3.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 25px;
+            font-weight: normal;
+        }
+
+        .about-quote {
+            font-size: 1.6rem;
+            font-style: italic;
+            color: var(--text-dark);
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .about-bio {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            position: relative;
+            color: var(--secondary-color);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-pink));
+            margin: 12px auto 0 auto;
+            border-radius: 3px;
+            transition: width 0.4s ease;
+        }
+
+        .glass-panel:hover .section-title::after {
+            width: 120px;
+        }
+
+        /* --- FEATURED CONTENT AUDIO/VIDEO PORTFOLIO HUB --- */
+        .featured-showcase {
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+            margin-bottom: 40px;
+        }
+
+        .video-card {
+            overflow: hidden;
+        }
+
+        .video-card:hover, .featured-showcase:hover {
+            transform: translateY(-10px) scale(1.03);
+            border-color: var(--accent-pink);
+            box-shadow: 0 25px 45px rgba(236, 72, 153, 0.25);
+        }
+
+        /* WRAPPER MATRIX FOR YOUTUBE COVER ART BACKGROUNDS */
+        .iframe-wrapper {
+            position: relative;
+            width: 100%;
+            padding-top: 177.78%; 
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.4s ease;
+            background-color: #111827;
+        }
+
+        /* ABSOLUTE IMAGE POSTER FOREGROUND OVERLAY */
+        .anime-poster-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 5;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            transition: opacity 0.5s cubic-bezier(0.25, 1, 0.5, 1), transform 0.5s ease;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 30px;
+        }
+
+        .poster-badge {
+            background: linear-gradient(45deg, var(--accent-pink), var(--primary-color));
+            color: white;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            letter-spacing: 1px;
+        }
+
+        .video-card:hover .anime-poster-overlay, 
+        .featured-showcase:hover .anime-poster-overlay {
+            opacity: 0;
+            transform: scale(1.08);
+            pointer-events: none; 
+        }
+
+        .video-card:hover .iframe-wrapper, .featured-showcase:hover .iframe-wrapper {
+            transform: scale(1.02);
+        }
+
+        .iframe-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            z-index: 2;
+            background: transparent;
+        }
+
+        /* --- ANIME PICTURES MATRIX --- */
+        .anime-showcase-title {
+            text-align: center;
+            font-size: 1.8rem;
+            color: var(--secondary-color);
+            margin: 20px 0 30px 0;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .anime-featured-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            width: 100%;
+        }
+
+        .anime-pic-card {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            aspect-ratio: 4 / 5;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            border: 4px solid var(--white);
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .anime-featured-grid .anime-pic-card:nth-child(1) { animation: floatPic 6s ease-in-out infinite; }
+        .anime-featured-grid .anime-pic-card:nth-child(2) { animation: floatPic 5s ease-in-out infinite 0.3s; }
+        .anime-featured-grid .anime-pic-card:nth-child(3) { animation: floatPic 5.5s ease-in-out infinite 0.6s; }
+
+        .anime-pic-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease, filter 0.4s ease;
+        }
+
+        .anime-pic-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(17, 24, 39, 0.95), rgba(37, 99, 235, 0.4), transparent);
+            opacity: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: var(--white);
+            padding: 25px;
+            text-align: center;
+            transition: opacity 0.4s ease;
+        }
+
+        .anime-pic-overlay h4 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            transform: translateY(20px);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .anime-pic-overlay p {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #f3f4f6;
+            transform: translateY(30px);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.05s;
+        }
+
+        .anime-pic-card:hover {
+            transform: scale(1.06) translateY(-12px) rotate(-1deg);
+            box-shadow: 0 25px 50px rgba(236, 72, 153, 0.4);
+            border-color: var(--accent-pink);
+            z-index: 5;
+        }
+
+        .anime-pic-card:hover img {
+            transform: scale(1.12);
+            filter: contrast(1.1) brightness(0.9);
+        }
+
+        .anime-pic-card:hover .anime-pic-overlay {
+            opacity: 1;
+        }
+
+        .anime-pic-card:hover .anime-pic-overlay h4,
+        .anime-pic-card:hover .anime-pic-overlay p {
+            transform: translateY(0);
+        }
+
+        .card-label {
+            padding: 22px 10px 5px 10px;
+            text-align: center;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        .video-card:hover .card-label, .featured-showcase:hover .card-label {
+            color: var(--primary-color);
+            transform: scale(1.05);
+        }
+
+        /* --- INSTA GALLERY SECTION --- */
+        .gallery-container {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 50px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            text-align: center;
+        }
+        
+        .gallery-headline {
+            font-size: 1.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #111827;
+            margin-bottom: 15px;
+        }
+
+        .insta-tag-link {
+            display: inline-block;
+            background: var(--insta-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2rem;
+            font-weight: 900;
+            text-decoration: none;
+            margin-bottom: 40px;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .insta-tag-link:hover {
+            transform: scale(1.15) rotate(-2deg);
+        }
+
+        .art-pics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .art-pic-wrapper {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            background-color: #e2e8f0;
+            aspect-ratio: 1 / 1;
+            cursor: pointer;
+            border: 4px solid #fff;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .art-pics-grid .art-pic-wrapper:nth-child(1) { animation: floatPic 5s ease-in-out infinite; }
+        .art-pics-grid .art-pic-wrapper:nth-child(2) { animation: floatPic 6s ease-in-out infinite 0.5s; }
+        .art-pics-grid .art-pic-wrapper:nth-child(3) { animation: floatPic 5.5s ease-in-out infinite 1s; }
+
+        .art-pic-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease, filter 0.4s ease;
+        }
+
+        .art-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2));
+            opacity: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: #fff;
+            padding: 20px;
+            transition: opacity 0.4s ease;
+        }
+
+        .art-overlay span {
+            font-weight: 700;
+            font-size: 1.2rem;
+            transform: translateY(20px);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .art-pic-wrapper:hover {
+            transform: scale(1.08) translateY(-10px) rotate(2deg);
+            box-shadow: 0 20px 35px rgba(236, 72, 153, 0.3);
+            border-color: #ec4899;
+            z-index: 10;
+        }
+
+        .art-pic-wrapper:hover img {
+            transform: scale(1.15);
+            filter: brightness(0.9);
+        }
+
+        .art-pic-wrapper:hover .art-overlay {
+            opacity: 1;
+        }
+
+        .art-pic-wrapper:hover .art-overlay span {
+            transform: translateY(0);
+        }
+
+        /* --- CONTACT SECTION --- */
+        .contact-form {
+            max-width: 650px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 45px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            transition: all 0.4s ease;
+        }
+
+        .contact-form:focus-within {
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+            border-color: rgba(37, 99, 235, 0.3);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--secondary-color);
+            transition: transform 0.3s ease, color 0.3s ease;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 1rem;
+            background-color: var(--white);
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-pink);
+            box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.12);
+            transform: scale(1.01);
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            border: none;
+            padding: 15px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(45deg, var(--accent-pink), var(--primary-color));
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(236, 72, 153, 0.35);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--secondary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 35px 0;
+            font-size: 0.95rem;
+            position: relative;
+        }
+
+        /* --- RESPONSIVE LAYOUT MATRIX (MOBILE) --- */
+        @media (max-width: 768px) {
+            nav {
+                justify-content: center;
+            }
+            .rumble-strip-container {
+                height: 65px;
+            }
+            .overlapping-logo {
+                font-size: 2.3rem;
+            }
+            .nav-links {
+                display: none;
+            }
+
+            #hero {
+                padding: 210px 0 100px 0;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .about-card {
+                padding: 30px 20px;
+            }
+
+            .cursive-title {
+                font-size: 2.5rem;
+            }
+
+            .about-quote {
+                font-size: 1.3rem;
+            }
+
+            .contact-strip {
+                border-radius: 20px;
+                padding: 15px;
+            }
+            
+            .gallery-container {
+                padding: 30px 15px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .featured-showcase .iframe-wrapper {
+                width: 360px;
+                padding-top: 640px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- INTERACTIVE BACKGROUND MATRIX LAYER -->
+    <canvas id="bg-canvas"></canvas>
+
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- NEW STRUCTURAL MATRIX: THE OVERLAPPING RUMBLE STRIP COMPONENT -->
+    <div class="rumble-strip-container">
+        <!-- Transparent Moving Anime Graphic Base -->
+        <div class="rumble-art-bg"></div>
+        <!-- Perfect Foreground Overlapping Big Bold Cursive Typography -->
+        <div class="overlapping-logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">The Legend Artist</div>
+    </div>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-card glass-panel hero-content">
+                <h1>Aayush Kumar Singh</h1>
+                <div class="subtitle">The Legend Artists</div>
+                <p>Building clean, functional, and modern web experiences alongside high-impact cinematic short-form design.</p>
+                
+                <!-- Personal Info Drawer Strip -->
+                <div class="contact-strip">
+                    <div class="contact-item">
+                        <strong>📞 Mobile:</strong> <span>845197195</span>
+                    </div>
+                    <div class="contact-item">
+                        <strong>✉️ Email:</strong> <a href="mailto:Write2aayushkumarsingh@gmail.com">Write2aayushkumarsingh@gmail.com</a>
+                    </div>
+                </div>
+
+                <a href="https://www.youtube.com/@thelegendartists" target="_blank" class="btn">Launch YouTube Channel</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="reveal-element">
+        <div class="container">
+            <div class="about-card glass-panel">
+                <h2 class="cursive-title">About him Aayush kumar singh</h2>
+                <div class="about-quote">Art  does not reproduce what  we see: rather , it makes us see.</div>
+                <div class="about-bio">🎨 Digital & traditional artist | ✏️ Specializing in realistic face sketches and custom anime art. Let’s bring your ideas to life! ✨👇</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CINEMATIC VIDEO & ANIME PICTURES FEATURED CONTENT HUB -->
+    <section id="portfolio" class="reveal-element">
+        <div class="container">
+            <h2 class="section-title">Featured Content</h2>
+            
+            <!-- MAIN FEATURED REEL WITH FOREGROUND COVER IMAGE -->
+            <div class="featured-showcase glass-panel">
+                <div class="iframe-wrapper">
+                    <!-- High Visibility Anime Poster Cover -->
+                    <div class="anime-poster-overlay" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=600&auto=format&fit=crop');">
+                        <span class="poster-badge">Hover to Stream Video</span>
+                    </div>
+                    <iframe src="https://www.youtube.com/embed/etiob9_181c" title="Popular Short Artwork Showcase" allowfullscreen></iframe>
+                </div>
+                <div class="card-label">Global Trending Release</div>
+            </div>
+
+            <!-- TWO PORTRAIT SHORT CARDS WITH FOREGROUND COVER IMAGES -->
+            <div class="video-grid">
+                <div class="video-card glass-panel">
+                    <div class="iframe-wrapper">
+                        <!-- High Visibility Anime Poster Cover -->
+                        <div class="anime-poster-overlay" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1578632767115-351597cf2477?q=80&w=600&auto=format&fit=crop');">
+                            <span class="poster-badge">Play Short</span>
+                        </div>
+                        <iframe src="https://www.youtube.com/embed/qVXhOgX9F7w" title="Production Short Reel Alpha" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-label">Creative Studio Work I</div>
+                </div>
+
+                <div class="video-card glass-panel">
+                    <div class="iframe-wrapper">
+                        <!-- High Visibility Anime Poster Cover -->
+                        <div class="anime-poster-overlay" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?q=80&w=600&auto=format&fit=crop');">
+                            <span class="poster-badge">Play Short</span>
+                        </div>
+                        <iframe src="https://www.youtube.com/embed/L9yv1jm8zEc" title="Production Short Reel Beta" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-label">Creative Studio Work II</div>
+                </div>
+            </div>
+
+            <!-- DYNAMIC INTERACTIVE ANIME MASTERPIECES SHOWCASE -->
+            <div class="glass-panel" style="padding: 40px 30px; border-top: 5px solid var(--accent-pink);">
+                <h3 class="anime-showcase-title">✨ Featured Anime Masterpieces ✨</h3>
+                <div class="anime-featured-grid">
+                    
+                    <div class="anime-pic-card" onclick="window.open('https://www.instagram.com/itz_purex.art', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?q=80&w=600&auto=format&fit=crop" alt="Epic Anime Concept Concept Sketch">
+                        <div class="anime-pic-overlay">
+                            <h4>Epic Custom Anime Lineart</h4>
+                            <p>Hand-crafted high-contrast customized layout concepts. Click to explore on Instagram! 🎨</p>
+                        </div>
+                    </div>
+
+                    <div class="anime-pic-card" onclick="window.open('https://www.instagram.com/itz_purex.art', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?q=80&w=600&auto=format&fit=crop" alt="Vibrant Digital Custom Cyberpunk Character Art">
+                        <div class="anime-pic-overlay">
+                            <h4>Vibrant Digital Illustration</h4>
+                            <p>Dynamic color scaling mixed with precise stylistic line rendering processes. ✏️</p>
+                        </div>
+                    </div>
+
+                    <div class="anime-pic-card" onclick="window.open('https://www.instagram.com/itz_purex.art', '_blank')">
+                        <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?q=80&w=600&auto=format&fit=crop" alt="Traditional Classic Ink Manga Art Composition">
+                        <div class="anime-pic-overlay">
+                            <h4>Shonen Traditional Realism</h4>
+                            <p>Hyper-focused expressions and action detailing brought directly to life. ✨</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTERACTIVE ARTIST INSTAGRAM PRESENTATION SECTION -->
+    <section id="services" class="reveal-element">
+        <div class="container">
+            <div class="gallery-container glass-panel">
+                <div class="gallery-headline"><b>About me i am an arist i am on insta my insta id :</b></div>
+                <a href="https://www.instagram.com/itz_purex.art" target="_blank" class="insta-tag-link"><b>itz_purex.art</b></a>
+                
+                <div class="art-pics-grid">
+                    <div class="art-pic-wrapper" onclick="window.open('https://www.instagram.com/itz_purex.art', '_blank')">
+                        <img src="https://picsum.photos/600/600?random=1" alt="Realistic Face Sketch Sample">
+                        <div class="art-overlay">
+                            <span>View Sketch Portfolio ✨</span>
+                        </div>
+                    </div>
+                    <div class="art-pic-wrapper" onclick="window.open('https://www.instagram.com/itz_purex.art', '_blank')">
+                        <img src="https://picsum.photos/600/600?random=2" alt="Custom Anime Art Sample">
+                        <div class="art-overlay">
+                            <span>View Anime Artwork 🎨</span>
+                        </div>
+                    </div>
+                    <div class="art-pic-wrapper" onclick="window.open('https://www.instagram.com/itz_purex.art', '_blank')">
+                        <img src="https://picsum.photos/600/600?random=3" alt="Digital Mastering Sample">
+                        <div class="art-overlay">
+                            <span>View Reel Processes ✏️</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="reveal-element">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <form class="contact-form" action="#" method="POST" onsubmit="alert('Thank you for your message! (This is a demo submit)'); return false;">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email Address" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="How can I help you?" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container" style="padding: 0;">
+            <p>&copy; 2026 The Legend Artist. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT ANIMATION AND MATRIX ENGINES -->
+    <script>
+        /* --- 1. VIEWPORT ENTITY REVEAL CONTROLLER --- */
+        const revealElements = document.querySelectorAll('.reveal-element');
+        
+        const revealOnScroll = () => {
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                if (elementTop < windowHeight * 0.88) {
+                    element.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+
+        /* --- 2. INTERACTIVE MOUSE-TRACKING PARTICLE MATRIX CANVAS ENGINE --- */
+        const canvas = document.getElementById('bg-canvas');
+        const ctx = canvas.getContext('2d');
+
+        let particlesArray = [];
+        const numberOfParticles = 60;
+        
+        const mouse = {
+            x: null,
+            y: null,
+            radius: 180
+        };
+
+        window.addEventListener('mousemove', (event) => {
+            mouse.x = event.clientX;
+            mouse.y = event.clientY;
+        });
+
+        window.addEventListener('mouseout', () => {
+            mouse.x = null;
+            mouse.y = null;
+        });
+
+        const resizeCanvas = () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        };
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 5 + 2;
+                this.speedX = (Math.random() - 0.5) * 2.2;
+                this.speedY = (Math.random() - 0.5) * 2.2;
+                const colors = ['#2563eb', '#ec4899', '#f97316', '#white', '#a855f7'];
+                this.color = colors[Math.floor(Math.random() * colors.length)];
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                if (this.x < 0 || this.x > canvas.width) this.speedX = -this.speedX;
+                if (this.y < 0 || this.y > canvas.height) this.speedY = -this.speedY;
+
+                if (mouse.x && mouse.y) {
+                    let dx = mouse.x - this.x;
+                    let dy = mouse.y - this.y;
+                    let distance = Math.sqrt(dx * dx + dy * dy);
+                    if (distance < mouse.radius) {
+                        this.x -= dx * 0.03;
+                        this.y -= dy * 0.03;
+                    }
+                }
+            }
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        const initParticles = () => {
+            particlesArray = [];
+            for (let i = 0; i < numberOfParticles; i++) {
+                particlesArray.push(new Particle());
+            }
+        };
+
+        const connectLines = () => {
+            for (let a = 0; a < particlesArray.length; a++) {
+                for (let b = a; b < particlesArray.length; b++) {
+                    let dx = particlesArray[a].x - particlesArray[b].x;
+                    let dy = particlesArray[a].y - particlesArray[b].y;
+                    let distance = Math.sqrt(dx * dx + dy * dy);
+
+                    if (distance < 120) {
+                        let opacity = (1 - (distance / 120)) * 0.3;
+                        ctx.strokeStyle = `rgba(236, 72, 153, ${opacity})`;
+                        ctx.lineWidth = 1.2;
+                        ctx.beginPath();
+                        ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+                        ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        };
+
+        const animate = () => {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particlesArray.forEach(particle => {
+                particle.update();
+                particle.draw();
+            });
+            connectLines();
+            requestAnimationFrame(animate);
+        };
+
+        initParticles();
+        animate();
+    </script>
+</body>
+</html>
